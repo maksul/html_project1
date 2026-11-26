@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+</head>
+<body>
+
+    <!-- Links (The "Hyper" in Hypertext) -->
+     <nav>
+        <a href="index.html" target="_blank">Home</a>
+        <a href="about.html" target="_blank">About</a>
+        <a href="blog.html" target="">Blog</a>
+        <a href="services.html" target="_blank">Services</a>
+        <a href="contact.html" target="_blank">Contact</a>
+     </nav>
+
+
+
+<!--Now, lets put content inside the <body>. HTML has 6 levels of heading, from <h1> (most important) 
+    to <h6> (least important)
+    -->
+<section id="About">  
+    <img src="makhazat.JPG" alt="makhazat Picture" width="100px" height="100px">
+    <h1> My name is Makhazat Suleiman, i an aspiring frontend developer. 
+        You are welcome to my page.
+    </h1>
+
+    <h2>Welcome to My Software Engineering Journey</h2>
+    <h3>Why I am learning Docker</h3>
+    <p>I am learming to containerize my applications</p>
+
+    <h3>My Goals</h3>
+    <p>I want to build real projects and get free certifications</p>
+    <p>To be become a fullstack developer</p>
+
+</section>
+
+<section id="resume">
+ <!-- Lists (ordered and Unordered) -->
+
+ <h3>Skills that i am learning</h3>
+
+ <ul>
+    <li>HTML</li>
+    <li>Docker</li>
+    <li>Linux</li>
+ </ul>
+
+ <h3>Steps to deploy an app:</h3>
+
+ <ol>
+    <li>Write the html code</li>
+    <li>Create a Dockerfile</li>
+    <li>Run container</li>
+ </ol>
+ 
+ </section>
+ 
+<!-- Image tag -->
+
+<section id="Gallery"> 
+      <img src="makhazat.JPG" alt="makhazat Pict" width="200px" height="200px">
+      <img src="maksul.JPG" alt="maksul" width="200px" height="200px">
+      <img src="IMG_3218.JPG" alt="makh" width="200px" height="200px">
+
+          <video width="400" controls width="200px" height="200px">
+             <source src="apartment.mp4" type="video/mp4">
+             <source src="mov_bbb.ogg" type="video/ogg">
+          </video>
+</section>
+
+<section class="Contact">   
+        <form id="regForm" method="POST" action="">
+        
+               <h2>Register</h2>
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Enter your name" required>
+                        
+                             <br>
+                            <label>Date of Birth</label>
+                            <input type="date" placeholder="Enter birth date" required>
+                             <br>
+                            <label>Email</label>
+                            <input type="email" placeholder="Enter your email">
+                            <br>
+                            <label>Gender</label>
+                            <select required>
+                              <option disabled selected>Select gender</option>
+                              <option>Male</option>
+                              <option>Female</option>
+                            </select>
+                            br 
+                            <button type="submit">Submit</button>
+                        
+        </form>
+
+    </section>
+
+     <footer>
+        <p>&copy; 2025 Maksul. All right reserved.</p>
+    </footer>
+
+</body>
+</html>
